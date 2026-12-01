@@ -1,133 +1,3 @@
-- repo: raspbian_stable
-  subrepo: main
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-5
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - misc
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-5
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-5
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-6
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-6
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - universe/misc
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-1
-  status: unique
-  maintainers:
-    - colint@debian.org
-  categories:
-    - misc
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-1
-  status: unique
-  maintainers:
-    - colint@debian.org
-  categories:
-    - misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-6
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - universe/misc
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-5
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - misc
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-2
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - misc
 - repo: raspbian_testing
   subrepo: main
   srcname: otp
@@ -141,6 +11,58 @@
     - packages@qa.debian.org
   categories:
     - misc
+- repo: raspbian_stable
+  subrepo: main
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-5
+  status: unique
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - misc
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.1
+  origversion: 1:1.2.1-1
+  status: outdated
+  maintainers:
+    - colint@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_16_04
+  subrepo: xenial/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-1
+  status: unique
+  maintainers:
+    - colint@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_18_04
+  subrepo: bionic/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-1build1
+  status: unique
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - universe/misc
 - repo: debian_11
   subrepo: bullseye/main
   srcname: otp
@@ -259,19 +181,6 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
-  srcname: otp
-  binnames:
-    - otp
-  visiblename: otp
-  version: 1.2.2
-  origversion: 1:1.2.2-5
-  status: unique
-  maintainers:
-    - packages@qa.debian.org
-  categories:
-    - misc
-- repo: parrot
   subrepo: parrot/main
   srcname: otp
   binnames:
@@ -284,21 +193,21 @@
     - packages@qa.debian.org
   categories:
     - misc
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
+- repo: parrot
+  subrepo: parrot-updates/main
   srcname: otp
   binnames:
     - otp
   visiblename: otp
-  version: 1.2.1
-  origversion: 1:1.2.1-1
-  status: outdated
+  version: 1.2.2
+  origversion: 1:1.2.2-5
+  status: unique
   maintainers:
-    - colint@debian.org
+    - packages@qa.debian.org
   categories:
-    - universe/misc
-- repo: ubuntu_16_04
-  subrepo: xenial/universe
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: otp
   binnames:
     - otp
@@ -309,20 +218,33 @@
   maintainers:
     - colint@debian.org
   categories:
-    - universe/misc
-- repo: ubuntu_18_04
-  subrepo: bionic/universe
+    - misc
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: otp
   binnames:
     - otp
   visiblename: otp
   version: 1.2.2
-  origversion: 1:1.2.2-1build1
+  origversion: 1:1.2.2-5
   status: unique
   maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
+    - packages@qa.debian.org
   categories:
-    - universe/misc
+    - misc
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-2
+  status: unique
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - misc
 - repo: ubuntu_20_04
   subrepo: focal/universe
   srcname: otp
@@ -357,6 +279,71 @@
   visiblename: otp
   version: 1.2.2
   origversion: 1:1.2.2-4
+  status: unique
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-5
+  status: unique
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-5
+  status: unique
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-6
+  status: unique
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-6
+  status: unique
+  maintainers:
+    - packages@qa.debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: otp
+  binnames:
+    - otp
+  visiblename: otp
+  version: 1.2.2
+  origversion: 1:1.2.2-6
   status: unique
   maintainers:
     - packages@qa.debian.org
