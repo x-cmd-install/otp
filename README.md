@@ -14,14 +14,14 @@ x install otp
 
 ## Code insight
 
-Total: **2,801,289** lines of code across **5399** files in the top 5 languages.
+Total: **2,801,593** lines of code across **5399** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Erlang | 1,791,849 | 306,755 | 293,390 | 4088 |
-| C | 395,755 | 59,396 | 68,873 | 601 |
+| Erlang | 1,792,034 | 306,772 | 293,404 | 4088 |
+| C | 395,870 | 59,410 | 68,886 | 601 |
 | Cpp | 200,259 | 13,356 | 26,367 | 151 |
-| CHeader | 116,459 | 44,317 | 21,978 | 486 |
+| CHeader | 116,463 | 44,319 | 21,980 | 486 |
 | Xml | 86,238 | 496 | 3,563 | 73 |
 
 ## OpenSSF Scorecard
@@ -30,7 +30,7 @@ Overall score: **8.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 9/27 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 9/29 approved changesets -- score normalized to 3
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `OTP-27.3.4.20` (2026-11-24)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 12,370 · **Forks**: 3,226 · **Open issues**: 3,846 · **Contributors**: 885
+- **Stars**: 12,374 · **Forks**: 3,226 · **Open issues**: 3,846 · **Contributors**: 885
 
 ## Totals (cumulative)
 
-- **Releases**: 389 · **Merged PRs**: 6350 · **Open PRs**: 274 · **Closed issues**: 3344 · **Open issues**: 502 · **Commits**: 67898
+- **Releases**: 389 · **Merged PRs**: 6353 · **Open PRs**: 274 · **Closed issues**: 3345 · **Open issues**: 501 · **Commits**: 67907
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 3 | 42 | 66 | 10 | 61 | 275 |
-| last60d | 2026-10-05 | 6 | 160 | 105 | 147 | 125 | 826 |
-| 90d | 2026-09-05 | 10 | 275 | 118 | 179 | 138 | 1302 |
-| last180d | 2026-06-07 | 25 | 499 | 154 | 242 | 156 | 2517 |
-| 360d | 2025-12-09 | 51 | 987 | 185 | 360 | 185 | 4659 |
-| last720d | 2024-12-14 | 93 | 1771 | 221 | 608 | 244 | 9608 |
+| 30d | 2026-11-05 | 3 | 43 | 66 | 10 | 61 | 283 |
+| last60d | 2026-10-06 | 6 | 156 | 104 | 148 | 123 | 835 |
+| 90d | 2026-09-06 | 10 | 278 | 118 | 180 | 137 | 1311 |
+| last180d | 2026-06-08 | 25 | 499 | 154 | 243 | 155 | 2526 |
+| 360d | 2025-12-10 | 51 | 987 | 185 | 360 | 184 | 4668 |
+| last720d | 2024-12-15 | 93 | 1774 | 221 | 609 | 242 | 9617 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for otp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:01:31Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:29:06Z._
