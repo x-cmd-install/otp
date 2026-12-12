@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 5875760,
       "digest": "sha256:a3d23e911f3f714fbe8af4c14f614961c7cc56e770062420632c3b46d3664591",
-      "download_count": 27,
+      "download_count": 30,
       "created_at": "2026-12-09T12:10:46Z",
       "updated_at": "2026-12-09T12:10:47Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/bom.spdx.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5702422,
       "digest": "sha256:4e9d5513f6ba3eadccfd5b1b962bb3d43530efe5825457d885a16da68bf8cd63",
-      "download_count": 23,
+      "download_count": 26,
       "created_at": "2026-12-09T16:56:39Z",
       "updated_at": "2026-12-09T16:56:40Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/bom.spdx.json.sigstore"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 171,
       "digest": "sha256:2bb6174a31733f0ff9c8cb2b654901b54444791fdb6b8c2429609ccd0aa90e83",
-      "download_count": 22,
+      "download_count": 27,
       "created_at": "2026-12-09T12:10:43Z",
       "updated_at": "2026-12-09T12:10:44Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/MD5.txt"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 51837,
       "digest": "sha256:0d1b91cb604cabd6b3ae900947d80caf299c323e7a9584fffd2ee1ddb41de673",
-      "download_count": 214,
+      "download_count": 291,
       "created_at": "2026-12-09T14:35:12Z",
       "updated_at": "2026-12-09T14:35:13Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/OTP-29.2.README"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 58604,
       "digest": "sha256:068f15d2a534e2cec6b3fc2284a53af91691a1d1f61a14e170064af572b04d53",
-      "download_count": 40,
+      "download_count": 50,
       "created_at": "2026-12-09T14:35:13Z",
       "updated_at": "2026-12-09T14:35:14Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/OTP-29.2.README.md"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 32774513,
       "digest": "sha256:e1d21f40b61bbb220eca35e76f2b6054398495da49c2b071e8b0f5fbc3b34739",
-      "download_count": 373,
+      "download_count": 520,
       "created_at": "2026-12-09T12:10:43Z",
       "updated_at": "2026-12-09T12:10:45Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_html_29.2.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5702422,
       "digest": "sha256:4e9d5513f6ba3eadccfd5b1b962bb3d43530efe5825457d885a16da68bf8cd63",
-      "download_count": 16,
+      "download_count": 20,
       "created_at": "2026-12-09T16:56:39Z",
       "updated_at": "2026-12-09T16:56:39Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_html_29.2.tar.gz.sigstore"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 1950303,
       "digest": "sha256:99b230822ef4473c9d63651d6d7e5e03896d3a996961247a81d111991f73606e",
-      "download_count": 227,
+      "download_count": 314,
       "created_at": "2026-12-09T12:10:43Z",
       "updated_at": "2026-12-09T12:10:44Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_man_29.2.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5702422,
       "digest": "sha256:4e9d5513f6ba3eadccfd5b1b962bb3d43530efe5825457d885a16da68bf8cd63",
-      "download_count": 20,
+      "download_count": 23,
       "created_at": "2026-12-09T16:56:39Z",
       "updated_at": "2026-12-09T16:56:40Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_man_29.2.tar.gz.sigstore"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 107070042,
       "digest": "sha256:b5d2a40c3503c0f2e930e69eb349b50cdf6a52dbcbc56c7efc8c0942dd27d0b1",
-      "download_count": 2576,
+      "download_count": 3406,
       "created_at": "2026-12-09T12:10:43Z",
       "updated_at": "2026-12-09T12:10:47Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_src_29.2.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 5702422,
       "digest": "sha256:4e9d5513f6ba3eadccfd5b1b962bb3d43530efe5825457d885a16da68bf8cd63",
-      "download_count": 84,
+      "download_count": 133,
       "created_at": "2026-12-09T16:56:39Z",
       "updated_at": "2026-12-09T16:56:39Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_src_29.2.tar.gz.sigstore"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 155986840,
       "digest": "sha256:2574683369508d2b8fa2218ae7cd884b4214c115d9ab0b23f5758eeb41009da7",
-      "download_count": 4653,
+      "download_count": 5663,
       "created_at": "2026-12-09T14:35:15Z",
       "updated_at": "2026-12-09T14:35:22Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_win64_29.2.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 187476676,
       "digest": "sha256:828c45b311888da7dc51bec2ec0054e5e391eaaa119a5a9dc53a769bc977a8b9",
-      "download_count": 343,
+      "download_count": 462,
       "created_at": "2026-12-09T15:12:06Z",
       "updated_at": "2026-12-09T15:12:13Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/otp_win64_29.2.zip"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 267,
       "digest": "sha256:9e7c6c1c2e055519292ee1a58f9224f274cfc016b001c925e3ea59ced96c7963",
-      "download_count": 166,
+      "download_count": 233,
       "created_at": "2026-12-09T12:10:44Z",
       "updated_at": "2026-12-09T12:10:44Z",
       "browser_download_url": "https://github.com/erlang/otp/releases/download/OTP-29.2/SHA256.txt"
