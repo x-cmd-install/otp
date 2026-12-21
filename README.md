@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,350 · **Forks**: 3,203 · **Open issues**: 3,879 · **Contributors**: 890
+- **Stars**: 12,350 · **Forks**: 3,204 · **Open issues**: 3,879 · **Contributors**: 890
 
 ## Totals (cumulative)
 
-- **Releases**: 392 · **Merged PRs**: 6399 · **Open PRs**: 305 · **Closed issues**: 3363 · **Open issues**: 516 · **Commits**: 68164
+- **Releases**: 392 · **Merged PRs**: 6399 · **Open PRs**: 306 · **Closed issues**: 3363 · **Open issues**: 516 · **Commits**: 68164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 6 | 50 | 87 | 12 | 51 | 231 |
-| last60d | 2026-10-21 | 6 | 143 | 126 | 154 | 94 | 615 |
-| 90d | 2026-09-21 | 12 | 263 | 148 | 184 | 146 | 1165 |
-| last180d | 2026-06-23 | 25 | 500 | 182 | 254 | 168 | 2451 |
-| 360d | 2025-12-25 | 53 | 1010 | 216 | 367 | 194 | 4752 |
-| last720d | 2024-12-30 | 96 | 1787 | 251 | 614 | 253 | 9774 |
+| 30d | 2026-11-21 | 6 | 46 | 86 | 10 | 45 | 231 |
+| last60d | 2026-10-22 | 6 | 132 | 126 | 153 | 90 | 615 |
+| 90d | 2026-09-22 | 12 | 253 | 148 | 183 | 146 | 1165 |
+| last180d | 2026-06-24 | 25 | 492 | 181 | 253 | 168 | 2451 |
+| 360d | 2025-12-26 | 53 | 1010 | 217 | 367 | 194 | 4752 |
+| last720d | 2024-12-31 | 96 | 1785 | 252 | 614 | 253 | 9772 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for otp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:45:20Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:16:49Z._
