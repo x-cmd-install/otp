@@ -14,11 +14,11 @@ x install otp
 
 ## 代码洞察
 
-合计: **2,805,092** 行代码（覆盖前 5 种语言、共 **5400** 个文件）。
+合计: **2,805,995** 行代码（覆盖前 5 种语言、共 **5401** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Erlang | 1,795,348 | 307,317 | 293,664 | 4089 |
+| Erlang | 1,796,251 | 307,539 | 293,817 | 4090 |
 | C | 396,061 | 59,460 | 68,911 | 601 |
 | Cpp | 200,256 | 13,359 | 26,367 | 151 |
 | CHeader | 116,460 | 44,319 | 21,980 | 486 |
@@ -26,11 +26,11 @@ x install otp
 
 ## OpenSSF Scorecard 评分
 
-总评分: **8.4 / 10**
+总评分: **8.2 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 10/27 approved changesets -- score normalized to 3
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## 源代码
@@ -41,47 +41,49 @@ x install otp
 
 ## 发布
 
-- **最新版本**: `OTP-29.2` (2026-12-09)
-- **最近提交**: 2026-12-18
-- **Release 含资产**: 14 个
+- **最新版本**: `OTP-28.5.0.11` (2026-12-21)
+- **最近提交**: 2026-12-21
+- **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 12,350 · **Fork**: 3,204 · **开放 issue**: 3,879 · **贡献者**: 890
+- **Star**: 12,351 · **Fork**: 3,203 · **开放 issue**: 3,884 · **贡献者**: 890
 
 ## 累计统计
 
-- **发布数**: 392 · **已合并 PR**: 6399 · **开放 PR**: 306 · **已关闭 issue**: 3363 · **开放 issue**: 516 · **提交数**: 68164
+- **发布数**: 394 · **已合并 PR**: 6400 · **开放 PR**: 312 · **已关闭 issue**: 3366 · **开放 issue**: 518 · **提交数**: 68202
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 6 | 46 | 86 | 10 | 45 | 231 |
-| last60d | 2026-10-22 | 6 | 132 | 126 | 153 | 90 | 615 |
-| 90d | 2026-09-22 | 12 | 253 | 148 | 183 | 146 | 1165 |
-| last180d | 2026-06-24 | 25 | 492 | 181 | 253 | 168 | 2451 |
-| 360d | 2025-12-26 | 53 | 1010 | 217 | 367 | 194 | 4752 |
-| last720d | 2024-12-31 | 96 | 1785 | 252 | 614 | 253 | 9772 |
+| 30d | 2026-11-22 | 8 | 46 | 91 | 10 | 50 | 246 |
+| last60d | 2026-10-23 | 8 | 131 | 129 | 155 | 91 | 634 |
+| 90d | 2026-09-23 | 11 | 248 | 152 | 185 | 147 | 1184 |
+| last180d | 2026-06-25 | 27 | 487 | 187 | 256 | 170 | 2470 |
+| 360d | 2025-12-27 | 55 | 1011 | 223 | 370 | 196 | 4771 |
+| last720d | 2025-01-01 | 98 | 1784 | 258 | 616 | 255 | 9808 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [bom.spdx.json](https://github.com/erlang/otp/releases/download/OTP-29.2/bom.spdx.json) | 5.6 MiB | `other` |
-| [bom.spdx.json.sigstore](https://github.com/erlang/otp/releases/download/OTP-29.2/bom.spdx.json.sigstore) | 5.4 MiB | `other` |
-| [MD5.txt](https://github.com/erlang/otp/releases/download/OTP-29.2/MD5.txt) | 171 B | `other` |
-| [OTP-29.2.README](https://github.com/erlang/otp/releases/download/OTP-29.2/OTP-29.2.README) | 50.6 KiB | `other` |
-| [OTP-29.2.README.md](https://github.com/erlang/otp/releases/download/OTP-29.2/OTP-29.2.README.md) | 57.2 KiB | `other` |
-| [otp_doc_html_29.2.tar.gz](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_html_29.2.tar.gz) | 31.3 MiB | `native/unknown` |
-| [otp_doc_html_29.2.tar.gz.sigstore](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_html_29.2.tar.gz.sigstore) | 5.4 MiB | `other` |
-| [otp_doc_man_29.2.tar.gz](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_man_29.2.tar.gz) | 1.9 MiB | `native/unknown` |
-| [otp_doc_man_29.2.tar.gz.sigstore](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_doc_man_29.2.tar.gz.sigstore) | 5.4 MiB | `other` |
-| [otp_src_29.2.tar.gz](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_src_29.2.tar.gz) | 102.1 MiB | `native/unknown` |
-| [otp_src_29.2.tar.gz.sigstore](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_src_29.2.tar.gz.sigstore) | 5.4 MiB | `other` |
-| [otp_win64_29.2.exe](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_win64_29.2.exe) | 148.8 MiB | `native/win/x64` |
-| [otp_win64_29.2.zip](https://github.com/erlang/otp/releases/download/OTP-29.2/otp_win64_29.2.zip) | 178.8 MiB | `native/win/x64` |
-| [SHA256.txt](https://github.com/erlang/otp/releases/download/OTP-29.2/SHA256.txt) | 267 B | `other` |
+| [bom.spdx.json](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/bom.spdx.json) | 5.5 MiB | `other` |
+| [bom.spdx.json.sigstore](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/bom.spdx.json.sigstore) | 5.4 MiB | `other` |
+| [MD5.txt](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/MD5.txt) | 186 B | `other` |
+| [OTP-28.5.0.11.README](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/OTP-28.5.0.11.README) | 5.1 KiB | `other` |
+| [OTP-28.5.0.11.README.md](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/OTP-28.5.0.11.README.md) | 5.5 KiB | `other` |
+| [otp_doc_html_28.5.0.11.tar.gz](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_doc_html_28.5.0.11.tar.gz) | 30.5 MiB | `native/unknown` |
+| [otp_doc_html_28.5.0.11.tar.gz.sigstore](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_doc_html_28.5.0.11.tar.gz.sigstore) | 5.4 MiB | `other` |
+| [otp_doc_man_28.5.0.11.tar.gz](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_doc_man_28.5.0.11.tar.gz) | 1.8 MiB | `native/unknown` |
+| [otp_doc_man_28.5.0.11.tar.gz.sigstore](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_doc_man_28.5.0.11.tar.gz.sigstore) | 5.4 MiB | `other` |
+| [otp_src_28.5.0.11.tar.gz](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_src_28.5.0.11.tar.gz) | 100.8 MiB | `native/unknown` |
+| [otp_src_28.5.0.11.tar.gz.sigstore](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_src_28.5.0.11.tar.gz.sigstore) | 5.4 MiB | `other` |
+| [otp_win32_28.5.0.11.exe](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_win32_28.5.0.11.exe) | 129.0 MiB | `native/win/x64` |
+| [otp_win32_28.5.0.11.zip](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_win32_28.5.0.11.zip) | 166.4 MiB | `native/win/x64` |
+| [otp_win64_28.5.0.11.exe](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_win64_28.5.0.11.exe) | 147.1 MiB | `native/win/x64` |
+| [otp_win64_28.5.0.11.zip](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/otp_win64_28.5.0.11.zip) | 176.9 MiB | `native/win/x64` |
+| [SHA256.txt](https://github.com/erlang/otp/releases/download/OTP-28.5.0.11/SHA256.txt) | 282 B | `other` |
 
 ## 改进这些数据
 
@@ -92,4 +94,4 @@ otp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:16:51Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:33:44Z._
