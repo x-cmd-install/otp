@@ -26,11 +26,11 @@ Total: **2,805,995** lines of code across **5401** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.2 / 10**
+Overall score: **7.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 3/26 approved changesets -- score normalized to 1
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,351 · **Forks**: 3,204 · **Open issues**: 3,887 · **Contributors**: 890
+- **Stars**: 12,346 · **Forks**: 3,196 · **Open issues**: 3,891 · **Contributors**: 890
 
 ## Totals (cumulative)
 
-- **Releases**: 394 · **Merged PRs**: 6400 · **Open PRs**: 317 · **Closed issues**: 3366 · **Open issues**: 521 · **Commits**: 68202
+- **Releases**: 394 · **Merged PRs**: 6400 · **Open PRs**: 310 · **Closed issues**: 3367 · **Open issues**: 524 · **Commits**: 68202
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 8 | 44 | 94 | 10 | 53 | 246 |
-| last60d | 2026-10-24 | 8 | 130 | 132 | 155 | 92 | 634 |
-| 90d | 2026-09-24 | 11 | 244 | 157 | 184 | 149 | 1184 |
-| last180d | 2026-06-26 | 27 | 484 | 192 | 256 | 173 | 2470 |
-| 360d | 2025-12-28 | 55 | 1011 | 228 | 370 | 199 | 4771 |
-| last720d | 2025-01-02 | 98 | 1784 | 263 | 616 | 258 | 9807 |
+| 30d | 2026-11-24 | 8 | 43 | 97 | 11 | 54 | 246 |
+| last60d | 2026-10-25 | 8 | 130 | 126 | 156 | 95 | 634 |
+| 90d | 2026-09-25 | 11 | 241 | 150 | 183 | 151 | 1184 |
+| last180d | 2026-06-27 | 27 | 484 | 185 | 257 | 176 | 2470 |
+| 360d | 2025-12-29 | 55 | 1010 | 221 | 371 | 202 | 4771 |
+| last720d | 2025-01-03 | 98 | 1784 | 256 | 617 | 261 | 9803 |
 
 ## Release assets
 
@@ -94,4 +94,4 @@ Install metadata for otp lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:49Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:53:32Z._
